@@ -1,6 +1,8 @@
 # Manhattan Public Space Finder
 
-A mobile-friendly web app that helps people find free places in Manhattan where they can sit indoors or eat their own food, using the city's Privately Owned Public Spaces (POPS), plus an analytics dashboard comparing what these spaces are required to provide with what is actually there.
+**Find a free place to sit or eat, indoors or out.**
+
+A mobile-friendly web app that helps people find free places in Manhattan to sit or eat their own food, indoors or out, using the city's Privately Owned Public Spaces (POPS), plus an analytics dashboard comparing what these spaces are required to provide with what is actually there.
 
 > **Status:** Proposal stage. Development begins Spring 2027 (CISC 4900, Jan 28 – May 27) if approved.
 
@@ -19,7 +21,7 @@ Manhattan has **571 privately owned public spaces at 366 buildings**: plazas, ar
 ## What this project will produce
 
 1. **A mobile-friendly web app.** A map and list of all Manhattan POPS, sorted by distance, with filters for Open Now, Indoor and Seating. Each space has a details page. Field-verified spaces show an entrance photo, directions for getting in, posted hours and posted food rules.
-2. **Field-verified data.** In-person visits to at least 25 spaces (up to 40 if time allows), focused on indoor spaces in Midtown and the Financial District, recording what is actually there.
+2. **Field-verified data.** In-person visits to at least 25 spaces (up to 40 if time allows), focused on indoor spaces in Midtown and the Financial District, recording what is actually there. Indoor spaces come first because they are the hardest to check from the street: hidden entrances, unlisted hours and rules posted inside. Outdoor plazas are visible from the sidewalk.
 3. **An analytics dashboard.** Where public seating exists across Manhattan, and how observed conditions compare with what each building is legally required to provide.
 4. **A documented SQL data pipeline** that turns the raw city dataset into clean, analysis-ready tables.
 
@@ -36,7 +38,7 @@ This project combines the city's data with current, dated site visits in a mobil
 
 ## Who it's for
 
-- **Main users:** people on foot in Manhattan who need a free indoor place to sit or eat, such as tourists, commuters, students and older adults.
+- **Main users:** people on foot in Manhattan who need a free place to sit or eat, especially indoors when it's cold or crowded, such as tourists, commuters, students and older adults.
 - **Dashboard audience:** community boards, public-space advocates and urban-planning students.
 
 ## Tech stack
