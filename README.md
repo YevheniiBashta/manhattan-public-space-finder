@@ -38,7 +38,7 @@ This project combines the city's data with current, dated site visits in a mobil
 
 ## Who it's for
 
-- **Main users:** people on foot in Manhattan who need a free place to sit or eat, especially indoors when it's cold or crowded, such as tourists, commuters, students and older adults.
+- **Main users:** people on foot in Manhattan who need a free place to sit or eat, especially indoors when it's too cold, too hot or crowded, such as tourists, commuters, students and older adults.
 - **Dashboard audience:** community boards, public-space advocates and urban-planning students.
 
 ## Tech stack

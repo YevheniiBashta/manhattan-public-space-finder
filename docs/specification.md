@@ -4,7 +4,7 @@
 
 Help people in Manhattan find a free place to sit or eat their own food, indoors or out, and make it clear which spaces are actually open, how to get in, and what's really there.
 
-The app covers all Manhattan POPS. Indoor spaces are the highlight: they matter most when it's cold or crowded, and they are the hardest to find and check from the street, so site visits focus on them.
+The app covers all Manhattan POPS. Indoor spaces are the highlight: they matter most when it's too cold, too hot or crowded, and they are the hardest to find and check from the street, so site visits focus on them.
 
 ## Success criteria (end of semester)
 
