@@ -29,7 +29,7 @@ Manhattan has **571 privately owned public spaces at 366 buildings**: plazas, ar
 
 | Alternative | What it lacks for this use |
 |---|---|
-| [APOPS](https://apops.mas.org/) (Municipal Art Society) | The most detailed POPS resource, but pages are current as of March 2023 and photos are over a decade old (from 2000 and 2012), with no "open now" status and no clear answer on eating your own food |
+| [APOPS](https://apops.mas.org/) (Municipal Art Society) | The most detailed POPS resource, with a map and filters by required amenity. But the filters show what buildings are *required* to have, not what is there today; "Food Service" means a required café or kiosk, not permission to eat your own food; there is no "open now", "near me" or indoor filter; and pages are current as of March 2023, with photos over a decade old (from 2000 and 2012) |
 | [NYC Open Data POPS map](https://data.cityofnewyork.us/City-Government/Privately-Owned-Public-Spaces-POPS-Map/qeta-4kqg) | Shows only legal requirements and an hours category; no opening times, filters, photos or "near me" |
 | Google Maps | Doesn't identify free public seating |
 | Social media and web searches | Scattered, unverified and often outdated |
