@@ -29,7 +29,7 @@ flowchart LR
     C --> V
     V -->|read| W
     P -->|entrance photos| W
-    W -->|"Still Open / Blocked"<br/>(insert only)| S
+    W -->|Still Open / Blocked<br/>insert only| S
     S --> V
     V -->|read| D
 ```
