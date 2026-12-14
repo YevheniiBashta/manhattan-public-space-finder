@@ -86,7 +86,7 @@ erDiagram
 | `buildings` | Cleaned from raw | 366 | One row per Manhattan POPS building, shown as a map marker |
 | `spaces` | Cleaned from raw | 571 | One row per individual public space (a building can have several) |
 | `required_amenities` | Cleaned from raw | ~2,000 | One row per building and required amenity |
-| `site_visits` | My field visits | 25+ (up to 40) | What I observed in person |
+| `site_visits` | My field visits | 25+ (all remaining indoor spaces, plus some outdoor) | What I observed in person |
 | `posted_hours` | My field visits | ~150–250 | Opening times from posted signs, one row per day |
 | `status_reports` | App users | tens to low hundreds | Anonymous "Still Open / Blocked" reports. No user location or identity is stored |
 

@@ -21,7 +21,7 @@ Manhattan has **571 privately owned public spaces at 366 buildings**: plazas, ar
 ## What this project will produce
 
 1. **A mobile-friendly web app.** A map and list of all Manhattan POPS, sorted by distance, with filters for Open Now, Indoor and Seating. Each space has a details page. Field-verified spaces show an entrance photo, directions for getting in, posted hours and posted food rules.
-2. **Field-verified data.** In-person visits to at least 25 spaces (up to 40 if time allows), focused on indoor spaces in Midtown and the Financial District, recording what is actually there. Indoor spaces come first because they are the hardest to check from the street: hidden entrances, unlisted hours and rules posted inside. Outdoor plazas are visible from the sidewalk.
+2. **Field-verified data.** In-person visits to at least 25 spaces, aiming to cover every indoor POPS that still exists, plus nearby outdoor plazas if time allows. Visits focus on indoor spaces in Midtown and the Financial District and record what is actually there. Indoor spaces come first because they are the hardest to check from the street: hidden entrances, unlisted hours and rules posted inside. Outdoor plazas are visible from the sidewalk.
 3. **An analytics dashboard.** Where public seating exists across Manhattan, and how observed conditions compare with what each building is legally required to provide.
 4. **A documented SQL data pipeline** that turns the raw city dataset into clean, analysis-ready tables.
 

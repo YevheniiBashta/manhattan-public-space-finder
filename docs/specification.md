@@ -64,7 +64,7 @@ The app covers all Manhattan POPS. Indoor spaces are the highlight: they matter 
 - Filters for Tables and Restrooms
 - "Most recent report" shown on the details page (for example, "Reported open 2 days ago")
 - Neighborhood names (from the city's neighborhood boundaries) instead of community district numbers
-- Up to 40 verified spaces
+- Verified visits to every remaining indoor POPS, plus nearby outdoor plazas
 
 ### Out of scope
 
