@@ -80,3 +80,7 @@ The reasons for each choice are in [docs/architecture.md](docs/architecture.md).
 ## Data source
 
 [Privately Owned Public Spaces (POPS)](https://data.cityofnewyork.us/d/rvih-nhyn), NYC Department of City Planning, via NYC Open Data.
+
+## AI use
+
+I used AI tools (Claude) to help draft the planning documents and will use them for coding help during development. I review and understand all AI-assisted work before committing it. The project idea, data analysis, site visits, and design decisions are my own.
