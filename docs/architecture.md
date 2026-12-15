@@ -3,19 +3,19 @@
 ## System diagram
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"lineColor": "#8b949e", "primaryTextColor": "#1f2328", "edgeLabelBackground": "#ffffff", "clusterBkg": "#f6f8fa", "clusterBorder": "#d0d7de", "titleColor": "#1f2328"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"lineColor": "#8b949e", "primaryTextColor": "#1f2328", "edgeLabelBackground": "#ffffff", "clusterBkg": "#ffffff", "clusterBorder": "#d0d7de", "titleColor": "#1f2328"}}}%%
 flowchart TB
     subgraph SRC["Data sources"]
         A["NYC Open Data<br/>POPS dataset"]
-        B["My site visits<br/>hours, photos, amenities"]
+        B["My site visits<br/>hours, amenities, photos"]
     end
 
     subgraph DB["Supabase database (PostgreSQL)"]
-        R[("Raw tables")]
+        R[("Raw tables<br/>city CSV")]
         C[("Clean tables")]
         P[("Photo storage")]
         V[("Reporting views")]
-        S[("Status reports")]
+        S[("Status reports<br/>Still Open / Blocked")]
     end
 
     subgraph OUT["What people use"]
@@ -23,15 +23,15 @@ flowchart TB
         W["Web app<br/>Flutter"]
     end
 
-    A -->|load CSV| R
+    A --> R
     R -->|SQL cleaning| C
-    B -->|visit form| C
-    B -->|photos| P
+    B --> C
+    B --> P
     C --> V
     V --> D
     V --> W
     P --> W
-    W -.->|Still Open / Blocked| S
+    W -.-> S
     S -.-> V
 
     classDef source fill:#ddf4ff,stroke:#0969da,color:#0a3069
