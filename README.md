@@ -4,7 +4,7 @@
 
 A mobile-friendly web app that helps people find free places in Manhattan to sit or eat their own food, indoors or out, using the city's Privately Owned Public Spaces (POPS), plus an analytics dashboard comparing what these spaces are required to provide with what is actually there.
 
-> **Status:** Planning complete. Development runs January 28 – May 27, 2027, as a CISC 4900 capstone project.
+> **Status:** Planning complete. Development runs January 28 – May 27, 2027, as a project for CISC 4900, Independent and Group Projects.
 
 ## The problem
 
