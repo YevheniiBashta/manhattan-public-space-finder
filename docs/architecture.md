@@ -3,35 +3,43 @@
 ## System diagram
 
 ```mermaid
-flowchart LR
-    subgraph Sources
-        A[NYC Open Data<br/>POPS dataset]
-        B[My site visits<br/>photos, posted hours,<br/>observed amenities]
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Segoe UI, Helvetica, Arial, sans-serif", "fontSize": "15px", "lineColor": "#8b949e", "primaryTextColor": "#1f2328", "edgeLabelBackground": "#ffffff", "clusterBkg": "#f6f8fa", "clusterBorder": "#d0d7de", "titleColor": "#1f2328"}}}%%
+flowchart TB
+    subgraph SRC["1 · Data sources"]
+        A["NYC Open Data<br/>POPS dataset"]
+        B["My site visits<br/>hours, photos, amenities"]
     end
 
-    subgraph Supabase["Supabase (PostgreSQL)"]
-        R[(Raw tables<br/>data as downloaded)]
-        C[(Clean tables<br/>buildings, spaces,<br/>amenities, visits)]
-        V[(Reporting views<br/>open now, required<br/>vs. observed)]
-        S[(Status reports<br/>from app users)]
-        P[Photo storage]
+    subgraph DB["2 · Supabase (PostgreSQL)"]
+        R[("Raw tables<br/>as downloaded")]
+        C[("Clean tables<br/>buildings, spaces, visits")]
+        P[("Photo storage")]
+        V[("Reporting views<br/>open now, required vs. found")]
+        S[("Status reports")]
     end
 
-    subgraph Users
-        W[Web app<br/>Flutter, in the<br/>phone browser]
-        D[Dashboard<br/>Power BI]
+    subgraph OUT["3 · What people use"]
+        W["Web app<br/>Flutter, in the phone browser"]
+        D["Dashboard<br/>Power BI"]
     end
 
     A -->|load CSV| R
     R -->|SQL cleaning| C
-    B -->|site-visit form| C
-    B --> P
+    B -->|visit form| C
+    B -->|photos| P
     C --> V
-    V -->|read| W
-    P -->|entrance photos| W
-    W -->|Still Open / Blocked<br/>insert only| S
-    S --> V
-    V -->|read| D
+    V --> W
+    V --> D
+    P --> W
+    W -.->|Still Open / Blocked| S
+    S -.-> V
+
+    classDef source fill:#ddf4ff,stroke:#0969da,color:#0a3069
+    classDef store fill:#dafbe1,stroke:#1a7f37,color:#0f3d1f
+    classDef output fill:#fff8c5,stroke:#9a6700,color:#4d2d00
+    class A,B source
+    class R,C,P,V,S store
+    class W,D output
 ```
 
 ## How data flows
