@@ -19,8 +19,8 @@ flowchart TB
     end
 
     subgraph OUT["What people use"]
-        W["Web app<br/>Flutter"]
         D["Dashboard<br/>Power BI"]
+        W["Web app<br/>Flutter"]
     end
 
     A -->|load CSV| R
@@ -28,8 +28,8 @@ flowchart TB
     B -->|visit form| C
     B -->|photos| P
     C --> V
-    V --> W
     V --> D
+    V --> W
     P --> W
     W -.->|Still Open / Blocked| S
     S -.-> V
