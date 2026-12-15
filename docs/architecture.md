@@ -3,23 +3,23 @@
 ## System diagram
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Segoe UI, Helvetica, Arial, sans-serif", "fontSize": "15px", "lineColor": "#8b949e", "primaryTextColor": "#1f2328", "edgeLabelBackground": "#ffffff", "clusterBkg": "#f6f8fa", "clusterBorder": "#d0d7de", "titleColor": "#1f2328"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"lineColor": "#8b949e", "primaryTextColor": "#1f2328", "edgeLabelBackground": "#ffffff", "clusterBkg": "#f6f8fa", "clusterBorder": "#d0d7de", "titleColor": "#1f2328"}}}%%
 flowchart TB
-    subgraph SRC["1 · Data sources"]
+    subgraph SRC["Data sources"]
         A["NYC Open Data<br/>POPS dataset"]
         B["My site visits<br/>hours, photos, amenities"]
     end
 
-    subgraph DB["2 · Supabase (PostgreSQL)"]
-        R[("Raw tables<br/>as downloaded")]
-        C[("Clean tables<br/>buildings, spaces, visits")]
+    subgraph DB["Supabase database (PostgreSQL)"]
+        R[("Raw tables")]
+        C[("Clean tables")]
         P[("Photo storage")]
-        V[("Reporting views<br/>open now, required vs. found")]
+        V[("Reporting views")]
         S[("Status reports")]
     end
 
-    subgraph OUT["3 · What people use"]
-        W["Web app<br/>Flutter, in the phone browser"]
+    subgraph OUT["What people use"]
+        W["Web app<br/>Flutter"]
         D["Dashboard<br/>Power BI"]
     end
 
