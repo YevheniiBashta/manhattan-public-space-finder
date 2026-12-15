@@ -69,16 +69,16 @@ The reasons for each choice are in [docs/architecture.md](docs/architecture.md).
 
 | Week | Milestone |
 |---|---|
-| 1–2 | Repository and Supabase set up: schemas, access rules and access tests. City data loaded and cleaned |
+| 1-2 | Repository and Supabase set up: schemas, access rules and access tests. City data loaded and cleaned |
 | 3 | Map of all Manhattan POPS online. **Week 3 proof:** the deployed map works on a phone over HTTPS, and Power BI Desktop connects to the database (CSV fallback tested) |
 | 4 | Details page. Visit form tried on the first 3 buildings, and the data model adjusted |
 | 5 | **Live presentation**: working map and first verified buildings. List view |
-| 6–7 | Filters (Open Now, Indoor, Seating). Entrance photos, directions and posted hours in the app |
+| 6-7 | Filters (Open Now, Indoor, Seating). Entrance photos, directions and posted hours in the app |
 | 8 | **Midpoint milestone** and **progress video**: working app with filters and 15+ verified buildings. "Still Open / Blocked" report button |
-| 9–11 | 25+ verified buildings. Analytics dashboard, including required vs. observed. Recruiting testers |
+| 9-11 | 25+ verified buildings. Analytics dashboard, including required vs. observed. Recruiting testers |
 | 12 | Testing with 5+ real users |
 | 13 | Fixes from testing, data accuracy check, revisits |
-| 14–15 | Polish, final report and **final video** |
+| 14-15 | Polish, final report and **final video** |
 
 **Site visits:**
 - Week 4: try out the visit form on 3 buildings.
